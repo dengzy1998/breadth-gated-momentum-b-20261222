@@ -27,6 +27,8 @@ const INIT_EXPOSURE = 0.85;
 const EXPO_LOW = 0.2;
 const EXPO_MID = 0.5;
 const MAX_SLIPPAGE_BPS = 1000;
+// Probe size: $30 keeps round-trip cost near $0.09 at 15bps/side while still
+// clearing the $1 minimum notional with room to spare.
 const PROBE_USD = 30;
 const FILL_TARGET = 84;
 const FINAL_BARS = 72;
